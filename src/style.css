@@ -35,3 +35,29 @@ body { margin: 0; overflow: hidden; }
   background: #19121e;
   line-height: 1.5;
 }
+
+#repo-link {
+  position: fixed;
+  right: 14px;
+  bottom: 12px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #f6ead6;
+  opacity: 0.35;
+  font: 12px / 1 ui-sans-serif, system-ui, sans-serif;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+#repo-link:hover,
+#repo-link:focus-visible {
+  opacity: 0.85;
+}
+
+#repo-link svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+}
